@@ -28,16 +28,20 @@ class MyHomePage extends StatelessWidget {
       body: Padding(
         // Padding รอบเนื้อหาหลัก
         padding: const EdgeInsets.all(16.0),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround, // จัดเรียง children ให้มีระยะห่างเท่ากัน
+        child: Column(
           children: <Widget>[
-            Icon(Icons.home, size: 40, color: Colors.blue), // ไอคอนบ้าน
-            Icon(Icons.search, size: 40, color: Colors.green), // ไอคอนบ้าน
-            Icon(Icons.person, size: 40, color: Colors.orange), // ไอคอนบ้าน
-          ]
-        )
+            Container(
+              margin: const EdgeInsets.all(10.0),
+              padding: const EdgeInsets.all(16.0),
+              decoration: BoxDecoration(
+                color: Colors.grey.shade200,
+                borderRadius: BorderRadius.circular(8.0),
+              ),
+              child: const Text('เนื้อหาการ์ดจะอยู่ตรงนี้'), // Placeholder
+            ),
+          ],
+        ),
       ),
     );
   }
 }
-
