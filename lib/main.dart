@@ -29,6 +29,7 @@ class MyHomePage extends StatelessWidget {
         // Padding รอบเนื้อหาหลัก
         padding: const EdgeInsets.all(16.0),
         child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceAround, // จัดเรียง children ให้มีระยะห่างเท่ากัน
           children: <Widget>[
             Icon(Icons.home, size: 40, color: Colors.blue), // ไอคอนบ้าน
             Icon(Icons.search, size: 40, color: Colors.green), // ไอคอนบ้าน
